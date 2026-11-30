@@ -1,0 +1,69 @@
+:root {
+    --principal: #1f4e79;
+    --acento: #c55a11;
+    --fondo: #f4f6f8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--fondo);
+    color: #222;
+    font-family: system-ui, sans-serif;
+}
+
+header {
+    background: var(--principal);
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 { margin: 0 0 .3rem; font-size: 2.4rem; }
+header p { margin: .2rem 0; }
+.nota { opacity: .85; font-size: .95rem; }
+
+.orla {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.2rem;
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, .08);
+    padding: 1.4rem 1rem;
+    text-align: center;
+    border-top: 6px solid var(--acento);
+}
+
+.tarjeta img {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    border: 3px solid var(--fondo);
+}
+
+.tarjeta h2 { font-size: 1.1rem; margin: .6rem 0 .3rem; color: var(--principal); }
+.tarjeta .frase { font-style: italic; color: #555; min-height: 2.5em; }
+
+.enlaces a {
+    display: inline-block;
+    margin: .3rem .2rem 0;
+    padding: .35rem .8rem;
+    border-radius: 6px;
+    background: var(--principal);
+    color: white;
+    text-decoration: none;
+    font-size: .9rem;
+}
+
+.enlaces a.github { background: #24292f; }
+
+footer { text-align: center; padding: 2rem; }
+footer a { color: var(--principal); }

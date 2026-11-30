@@ -1,0 +1,4 @@
+nombre: Nombre Apellido
+github: tu-usuario-de-github
+web: https://tu-usuario-de-github.github.io
+frase: Una frase sobre ti, de una línea.

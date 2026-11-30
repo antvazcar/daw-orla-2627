@@ -1,0 +1,4 @@
+nombre: Antonio Vázquez (profesor)
+github: antvazcar
+web:
+frase: Si no está en el historial, no ha pasado.
