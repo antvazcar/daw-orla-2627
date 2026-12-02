@@ -1,0 +1,4 @@
+nombre: Cristina Sevillano
+github: cristinadaw26
+web: https://cristinadaw26.github.io
+frase: Organizadora de Brisa Latina
