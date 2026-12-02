@@ -1,0 +1,4 @@
+nombre: Iván Gálvez
+github: ivangalvez-hue
+web: https://ivangalvez-hue.github.io
+frase: Mi lema: equivocarse es aprender.
