@@ -1,0 +1,4 @@
+nombre: Natalio Cortés González
+github: nataliocortesdonana
+web: https://nataliocortesdonana.github.io
+frase: Equivocarse es aprender.
