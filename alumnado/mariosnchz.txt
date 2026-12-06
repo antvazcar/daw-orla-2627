@@ -1,0 +1,4 @@
+nombre: Mario Sánchez Marín
+github: mariosnchz
+web: https://mariosnchz.github.io
+frase: No hace falta motivación, hace falta empezar.
