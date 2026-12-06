@@ -1,0 +1,4 @@
+nombre: Cristian Garcia Rodriguez
+github: cristiangarcia-star
+web: https://cristiangarcia-star.github.io
+frase: pedro sanchez a dimitido
