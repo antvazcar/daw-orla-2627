@@ -1,0 +1,4 @@
+nombre: Cristian Verdun
+github: cristianverdun-crypto
+web: https://cristianverdun-crypto.github.io
+frase: Apruebame
