@@ -1,0 +1,4 @@
+nombre: Luis Lamas
+github: LuisLamas1
+web: https://LuisLamas1.github.io
+frase: Del código espagueti al commit limpio.
